@@ -31,7 +31,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -41,7 +42,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -57,18 +59,18 @@
     "actions": [
         {
             "type": "vaginalfingering",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "gropingbutt",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "handjob",
             "actor": 2,
-            "target": 1
+            "target": 0
         }
     ],
     "tags": [

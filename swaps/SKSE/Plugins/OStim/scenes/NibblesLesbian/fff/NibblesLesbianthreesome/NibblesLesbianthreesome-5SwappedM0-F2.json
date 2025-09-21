@@ -15,7 +15,8 @@
             "feetOnGround": true,
             "tags": [
                 "lyingside",
-                "climaxing"
+                "climaxing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -25,7 +26,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingside",
-                "climaxing"
+                "climaxing",
+                "animationIndex2"
             ],
             "animationIndex": 2
         },
@@ -35,12 +37,18 @@
             "feetOnGround": true,
             "tags": [
                 "lyingside",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
     ],
     "actions": [
+        {
+            "type": "lickingvagina",
+            "actor": 2,
+            "target": 0
+        },
         {
             "type": "lickingvagina",
             "actor": 0,
@@ -50,11 +58,6 @@
             "type": "lickingvagina",
             "actor": 1,
             "target": 2
-        },
-        {
-            "type": "lickingvagina",
-            "actor": 2,
-            "target": 0
         }
     ],
     "tags": [

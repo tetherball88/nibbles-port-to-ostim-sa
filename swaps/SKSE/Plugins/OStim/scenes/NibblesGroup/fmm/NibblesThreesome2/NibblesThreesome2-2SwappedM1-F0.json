@@ -36,7 +36,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -46,7 +47,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -62,18 +64,18 @@
     "actions": [
         {
             "type": "vaginalsex",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "holdinghip",
-            "actor": 0,
+            "actor": 1,
             "target": 2
         },
         {
             "type": "blowjob",
             "actor": 2,
-            "target": 1
+            "target": 0
         }
     ],
     "tags": [

@@ -31,7 +31,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -41,7 +42,8 @@
             "scale": 1,
             "feetOnGround": true,
             "tags": [
-                "standing"
+                "standing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         },
@@ -58,7 +60,7 @@
     "actions": [
         {
             "type": "vaginalfingering",
-            "actor": 1,
+            "actor": 0,
             "target": 2
         }
     ],

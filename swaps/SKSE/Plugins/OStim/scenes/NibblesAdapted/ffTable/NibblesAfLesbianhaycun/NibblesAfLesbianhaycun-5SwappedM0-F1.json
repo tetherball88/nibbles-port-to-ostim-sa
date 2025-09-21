@@ -35,7 +35,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "autoTransitions": {
                 "climax": "NibblesAfLesbianhaycun-6"
@@ -47,7 +48,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "lyingback"
+                "lyingback",
+                "animationIndex0"
             ],
             "animationIndex": 0,
             "autoTransitions": {
@@ -58,8 +60,8 @@
     "actions": [
         {
             "type": "lickingvagina",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

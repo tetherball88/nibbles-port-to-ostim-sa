@@ -36,7 +36,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingfront",
-                "ontop"
+                "ontop",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -46,7 +47,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "onbottom"
+                "onbottom",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -54,23 +56,23 @@
     "actions": [
         {
             "type": "hug",
+            "actor": 1,
+            "target": 0
+        },
+        {
+            "type": "kissing",
             "actor": 0,
             "target": 1
         },
         {
-            "type": "kissing",
-            "actor": 1,
-            "target": 0
-        },
-        {
             "type": "rubbingclitoris",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         },
         {
             "type": "holdingarm",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [

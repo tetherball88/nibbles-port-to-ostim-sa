@@ -14,7 +14,8 @@
             "scale": 1,
             "feetOnGround": false,
             "tags": [
-                "kneeling"
+                "kneeling",
+                "animationIndex1"
             ],
             "animationIndex": 1
         },
@@ -24,7 +25,8 @@
             "feetOnGround": false,
             "tags": [
                 "lyingback",
-                "climaxing"
+                "climaxing",
+                "animationIndex0"
             ],
             "animationIndex": 0
         }
@@ -32,8 +34,8 @@
     "actions": [
         {
             "type": "lickingvagina",
-            "actor": 1,
-            "target": 0
+            "actor": 0,
+            "target": 1
         }
     ],
     "noRandomSelection": true,
