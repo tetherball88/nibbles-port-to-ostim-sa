@@ -1,0 +1,66 @@
+{
+    "name": "Nibbles Lesbian 69",
+    "modpack": "Nibbles",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_ff_regular_nibbles",
+            "description": "Nibbles Lesbian 69",
+            "icon": "OStim/sexual/sixtynine_ff"
+        },
+        {
+            "destination": "NibblesLesbian69-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_ff_regular_nibbles",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesLesbian69_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "facingaway"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingback"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "rubbingclitoris"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "lickingvagina"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdinghip"
+        }
+    ],
+    "tags": [
+        "facesitting"
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "name": "Nibbles Anal Fingering",
+    "modpack": "Nibbles",
+    "length": 4,
+    "navigations": [
+        {
+            "origin": "tt_fm_regular_foreplay_nibbles",
+            "description": "Nibbles Anal Fingering",
+            "icon": "OStim/sexual/vaginalfingering_mf"
+        },
+        {
+            "destination": "NibblesAnalfingering-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_regular_foreplay_nibbles",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesAnalfingering_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "sitting",
+                "onbottom"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingfront",
+                "ontop",
+                "facingaway"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "spanking"
+        }
+    ],
+    "tags": [
+        "nibbles",
+        "spank"
+    ]
+}

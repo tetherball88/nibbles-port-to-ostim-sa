@@ -1,0 +1,62 @@
+{
+    "name": "Nibbles Standing Fuck 2",
+    "modpack": "Nibbles",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "NibblesStandingfuck2-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "NibblesStandingfuck2-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_regular_standing_nibbles",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesStandingfuck2_2"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 3,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "facingaway"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingbody"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        }
+    ],
+    "tags": [
+        "bodyguard"
+    ]
+}

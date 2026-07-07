@@ -1,0 +1,34 @@
+{
+    "name": "Nibbles Chair Dildo",
+    "modpack": "Nibbles",
+    "length": 12,
+    "destination": "NibblesAfChairdildo-4",
+    "speeds": [
+        {
+            "animation": "NibblesAfChairdildo_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginaltoying",
+            "actor": 0,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "nibbles",
+        "transition"
+    ],
+    "furniture": "chair"
+}

@@ -1,0 +1,59 @@
+{
+    "name": "Nibbles Blowjob",
+    "modpack": "Nibbles",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "NibblesBlowjob-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "NibblesBlowjob-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_regular_blowjob_nibbles",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesBlowjob_2"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": -2,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "blowjob"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdingthigh"
+        }
+    ],
+    "tags": []
+}

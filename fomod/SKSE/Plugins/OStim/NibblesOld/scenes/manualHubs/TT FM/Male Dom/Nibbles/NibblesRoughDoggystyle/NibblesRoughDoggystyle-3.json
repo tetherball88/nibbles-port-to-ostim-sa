@@ -1,0 +1,69 @@
+{
+    "name": "Nibbles Rough Doggy Style",
+    "modpack": "Nibbles",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "NibblesRoughDoggystyle-4",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "NibblesRoughDoggystyle-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_male_dom_nibbles",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesRoughDoggystyle_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling"
+            ],
+            "autoTransitions": {
+                "climax": "NibblesRoughDoggystyle-4"
+            }
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "facingaway",
+                "bendover"
+            ],
+            "autoTransitions": {
+                "climax": "NibblesRoughDoggystyle-4"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingarm"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        }
+    ],
+    "tags": [
+        "dom",
+        "doggystyle"
+    ]
+}

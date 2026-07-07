@@ -1,0 +1,59 @@
+{
+    "name": "TT FF Table",
+    "modpack": "Nibbles",
+    "length": 2.0,
+    "furniture": "table",
+    "speeds": [
+        {
+            "animation": "OStimTable2PBehindFF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStimTable2PBehindFF",
+            "description": "TT FF Table",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "origin": "OStimTable2PStandingLeaningFF",
+            "description": "TT FF Table",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "origin": "OStimTable2PStandingSittingFF",
+            "description": "TT FF Table",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStimTable2PBehindFF",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1.03,
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "facingaway",
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

@@ -1,0 +1,137 @@
+b -Tn NibblesBondagepostblowjob_1_1 ..\NibblesSpawnedFurniture\NibblesBondagepostblowjob\NibblesBondagepostblowjob_1_1.hkx
+b -Tn NibblesBondagepostblowjob_2_1 ..\NibblesSpawnedFurniture\NibblesBondagepostblowjob\NibblesBondagepostblowjob_2_1.hkx
+b -Tn NibblesBondagepostblowjob_3_1 ..\NibblesSpawnedFurniture\NibblesBondagepostblowjob\NibblesBondagepostblowjob_3_1.hkx
+b -Tn NibblesBondagepostblowjob_4_1 ..\NibblesSpawnedFurniture\NibblesBondagepostblowjob\NibblesBondagepostblowjob_4_1.hkx
+b -Tn NibblesBondagepostblowjob_5_1 ..\NibblesSpawnedFurniture\NibblesBondagepostblowjob\NibblesBondagepostblowjob_5_1.hkx
+b -o NibblesBondagepostblowjob_1_0 ..\NibblesSpawnedFurniture\NibblesBondagepostblowjob\NibblesBondagepostblowjob_1_0.hkx Rpost03
+b -o NibblesBondagepostblowjob_2_0 ..\NibblesSpawnedFurniture\NibblesBondagepostblowjob\NibblesBondagepostblowjob_2_0.hkx Rpost03
+b -o NibblesBondagepostblowjob_3_0 ..\NibblesSpawnedFurniture\NibblesBondagepostblowjob\NibblesBondagepostblowjob_3_0.hkx Rpost03
+b -o NibblesBondagepostblowjob_4_0 ..\NibblesSpawnedFurniture\NibblesBondagepostblowjob\NibblesBondagepostblowjob_4_0.hkx Rpost03
+b -o NibblesBondagepostblowjob_5_0 ..\NibblesSpawnedFurniture\NibblesBondagepostblowjob\NibblesBondagepostblowjob_5_0.hkx Rpost03
+b -Tn NibblesBondagepostfemdom_1_1 ..\NibblesSpawnedFurniture\NibblesBondagepostfemdom\NibblesBondagepostfemdom_1_1.hkx
+b -Tn NibblesBondagepostfemdom_2_1 ..\NibblesSpawnedFurniture\NibblesBondagepostfemdom\NibblesBondagepostfemdom_2_1.hkx
+b -Tn NibblesBondagepostfemdom_3_1 ..\NibblesSpawnedFurniture\NibblesBondagepostfemdom\NibblesBondagepostfemdom_3_1.hkx
+b -Tn NibblesBondagepostfemdom_4_1 ..\NibblesSpawnedFurniture\NibblesBondagepostfemdom\NibblesBondagepostfemdom_4_1.hkx
+b -Tn NibblesBondagepostfemdom_5_1 ..\NibblesSpawnedFurniture\NibblesBondagepostfemdom\NibblesBondagepostfemdom_5_1.hkx
+b -o NibblesBondagepostfemdom_1_0 ..\NibblesSpawnedFurniture\NibblesBondagepostfemdom\NibblesBondagepostfemdom_1_0.hkx Rpost03
+b -o NibblesBondagepostfemdom_2_0 ..\NibblesSpawnedFurniture\NibblesBondagepostfemdom\NibblesBondagepostfemdom_2_0.hkx Rpost03
+b -o NibblesBondagepostfemdom_3_0 ..\NibblesSpawnedFurniture\NibblesBondagepostfemdom\NibblesBondagepostfemdom_3_0.hkx Rpost03
+b -o NibblesBondagepostfemdom_4_0 ..\NibblesSpawnedFurniture\NibblesBondagepostfemdom\NibblesBondagepostfemdom_4_0.hkx Rpost03
+b -o NibblesBondagepostfemdom_5_0 ..\NibblesSpawnedFurniture\NibblesBondagepostfemdom\NibblesBondagepostfemdom_5_0.hkx Rpost03
+b -o NibblesBondageposttoyfemdom_1_1 ..\NibblesSpawnedFurniture\NibblesBondageposttoyfemdom\NibblesBondageposttoyfemdom_1_1.hkx Onahole01
+b -o NibblesBondageposttoyfemdom_2_1 ..\NibblesSpawnedFurniture\NibblesBondageposttoyfemdom\NibblesBondageposttoyfemdom_2_1.hkx Onahole01
+b -o NibblesBondageposttoyfemdom_3_1 ..\NibblesSpawnedFurniture\NibblesBondageposttoyfemdom\NibblesBondageposttoyfemdom_3_1.hkx Onahole01
+b -o NibblesBondageposttoyfemdom_4_1 ..\NibblesSpawnedFurniture\NibblesBondageposttoyfemdom\NibblesBondageposttoyfemdom_4_1.hkx Onahole01
+b -o NibblesBondageposttoyfemdom_5_1 ..\NibblesSpawnedFurniture\NibblesBondageposttoyfemdom\NibblesBondageposttoyfemdom_5_1.hkx Onahole01
+b -o NibblesBondageposttoyfemdom_1_0 ..\NibblesSpawnedFurniture\NibblesBondageposttoyfemdom\NibblesBondageposttoyfemdom_1_0.hkx Rpost03
+b -o NibblesBondageposttoyfemdom_2_0 ..\NibblesSpawnedFurniture\NibblesBondageposttoyfemdom\NibblesBondageposttoyfemdom_2_0.hkx Rpost03
+b -o NibblesBondageposttoyfemdom_3_0 ..\NibblesSpawnedFurniture\NibblesBondageposttoyfemdom\NibblesBondageposttoyfemdom_3_0.hkx Rpost03
+b -o NibblesBondageposttoyfemdom_4_0 ..\NibblesSpawnedFurniture\NibblesBondageposttoyfemdom\NibblesBondageposttoyfemdom_4_0.hkx Rpost03
+b -o NibblesBondageposttoyfemdom_5_0 ..\NibblesSpawnedFurniture\NibblesBondageposttoyfemdom\NibblesBondageposttoyfemdom_5_0.hkx Rpost03
+b -o NibblesBondagepost_1_1 ..\NibblesSpawnedFurniture\NibblesBondagepost\NibblesBondagepost_1_1.hkx Rpost03
+b -o NibblesBondagepost_2_1 ..\NibblesSpawnedFurniture\NibblesBondagepost\NibblesBondagepost_2_1.hkx Rpost03
+b -o NibblesBondagepost_3_1 ..\NibblesSpawnedFurniture\NibblesBondagepost\NibblesBondagepost_3_1.hkx Rpost03
+b -o NibblesBondagepost_4_1 ..\NibblesSpawnedFurniture\NibblesBondagepost\NibblesBondagepost_4_1.hkx Rpost03
+b -o NibblesBondagepost_5_1 ..\NibblesSpawnedFurniture\NibblesBondagepost\NibblesBondagepost_5_1.hkx Rpost03
+b -Tn NibblesBondagepost_1_0 ..\NibblesSpawnedFurniture\NibblesBondagepost\NibblesBondagepost_1_0.hkx
+b -Tn NibblesBondagepost_2_0 ..\NibblesSpawnedFurniture\NibblesBondagepost\NibblesBondagepost_2_0.hkx
+b -Tn NibblesBondagepost_3_0 ..\NibblesSpawnedFurniture\NibblesBondagepost\NibblesBondagepost_3_0.hkx
+b -Tn NibblesBondagepost_4_0 ..\NibblesSpawnedFurniture\NibblesBondagepost\NibblesBondagepost_4_0.hkx
+b -Tn NibblesBondagepost_5_0 ..\NibblesSpawnedFurniture\NibblesBondagepost\NibblesBondagepost_5_0.hkx
+b -o NibblesChairdildo_1_0 ..\NibblesSpawnedFurniture\NibblesChairdildo\NibblesChairdildo_1_0.hkx Dildo01 Chair01
+b -o NibblesChairdildo_2_0 ..\NibblesSpawnedFurniture\NibblesChairdildo\NibblesChairdildo_2_0.hkx Dildo01 Chair01
+b -o NibblesChairdildo_3_0 ..\NibblesSpawnedFurniture\NibblesChairdildo\NibblesChairdildo_3_0.hkx Dildo01 Chair01
+b -o NibblesChairdildo_4_0 ..\NibblesSpawnedFurniture\NibblesChairdildo\NibblesChairdildo_4_0.hkx Dildo01 Chair01
+b -o NibblesChairdildo_5_0 ..\NibblesSpawnedFurniture\NibblesChairdildo\NibblesChairdildo_5_0.hkx Dildo01 Chair01
+b -o NibblesLesbianhaycun_1_0 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_1_0.hkx NibblesHaybale02
+b -o NibblesLesbianhaycun_2_0 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_2_0.hkx NibblesHaybale02
+b -o NibblesLesbianhaycun_3_0 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_3_0.hkx NibblesHaybale02
+b -o NibblesLesbianhaycun_4_0 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_4_0.hkx NibblesHaybale02
+b -o NibblesLesbianhaycun_5_0 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_5_0.hkx NibblesHaybale02
+b -o NibblesLesbianhaycun_6_0 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_6_0.hkx NibblesHaybale02
+b -Tn NibblesLesbianhaycun_1_1 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_1_1.hkx
+b -Tn NibblesLesbianhaycun_2_1 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_2_1.hkx
+b -Tn NibblesLesbianhaycun_3_1 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_3_1.hkx
+b -Tn NibblesLesbianhaycun_4_1 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_4_1.hkx
+b -Tn NibblesLesbianhaycun_5_1 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_5_1.hkx
+b -Tn NibblesLesbianhaycun_6_1 ..\NibblesSpawnedFurniture\NibblesLesbianhaycun\NibblesLesbianhaycun_6_1.hkx
+b -o NibblesMimic_1_0 ..\NibblesSpawnedFurniture\NibblesMimic\NibblesMimic_1_0.hkx ChestUpper1 ChestLower1 Tentacle11
+b -o NibblesMimic_2_0 ..\NibblesSpawnedFurniture\NibblesMimic\NibblesMimic_2_0.hkx ChestUpper2 ChestLower2 Tentacle21
+b -o NibblesMimic_3_0 ..\NibblesSpawnedFurniture\NibblesMimic\NibblesMimic_3_0.hkx ChestUpper3 ChestLower3 Tentacle31 Tentacle32
+b -o NibblesMimic_4_0 ..\NibblesSpawnedFurniture\NibblesMimic\NibblesMimic_4_0.hkx ChestUpper4 ChestLower4 Tentacle41 Tentacle42 Tentacle43
+b -o NibblesMimic_5_0 ..\NibblesSpawnedFurniture\NibblesMimic\NibblesMimic_5_0.hkx ChestUpper5 ChestLower5 Tentacle51 Tentacle52 Tentacle53
+b -o NibblesPillory_1_1 ..\NibblesSpawnedFurniture\NibblesPillory\NibblesPillory_1_1.hkx Pillory01
+b -o NibblesPillory_2_1 ..\NibblesSpawnedFurniture\NibblesPillory\NibblesPillory_2_1.hkx Pillory01
+b -o NibblesPillory_3_1 ..\NibblesSpawnedFurniture\NibblesPillory\NibblesPillory_3_1.hkx Pillory01
+b -o NibblesPillory_4_1 ..\NibblesSpawnedFurniture\NibblesPillory\NibblesPillory_4_1.hkx Pillory01
+b -o NibblesPillory_5_1 ..\NibblesSpawnedFurniture\NibblesPillory\NibblesPillory_5_1.hkx Pillory01
+b -Tn NibblesPillory_1_0 ..\NibblesSpawnedFurniture\NibblesPillory\NibblesPillory_1_0.hkx
+b -Tn NibblesPillory_2_0 ..\NibblesSpawnedFurniture\NibblesPillory\NibblesPillory_2_0.hkx
+b -Tn NibblesPillory_3_0 ..\NibblesSpawnedFurniture\NibblesPillory\NibblesPillory_3_0.hkx
+b -Tn NibblesPillory_4_0 ..\NibblesSpawnedFurniture\NibblesPillory\NibblesPillory_4_0.hkx
+b -Tn NibblesPillory_5_0 ..\NibblesSpawnedFurniture\NibblesPillory\NibblesPillory_5_0.hkx
+b -Tn NibblesSpankingchair_1_1 ..\NibblesSpawnedFurniture\NibblesSpankingchair\NibblesSpankingchair_1_1.hkx
+b -Tn NibblesSpankingchair_2_1 ..\NibblesSpawnedFurniture\NibblesSpankingchair\NibblesSpankingchair_2_1.hkx
+b -Tn NibblesSpankingchair_3_1 ..\NibblesSpawnedFurniture\NibblesSpankingchair\NibblesSpankingchair_3_1.hkx
+b -Tn NibblesSpankingchair_4_1 ..\NibblesSpawnedFurniture\NibblesSpankingchair\NibblesSpankingchair_4_1.hkx
+b -o NibblesSpankingchair_1_0 ..\NibblesSpawnedFurniture\NibblesSpankingchair\NibblesSpankingchair_1_0.hkx Chair01
+b -o NibblesSpankingchair_2_0 ..\NibblesSpawnedFurniture\NibblesSpankingchair\NibblesSpankingchair_2_0.hkx Chair01
+b -o NibblesSpankingchair_3_0 ..\NibblesSpawnedFurniture\NibblesSpankingchair\NibblesSpankingchair_3_0.hkx Chair01
+b -o NibblesSpankingchair_4_0 ..\NibblesSpawnedFurniture\NibblesSpankingchair\NibblesSpankingchair_4_0.hkx Chair01
+b -Tn NibblesSpanking_1_1 ..\NibblesSpawnedFurniture\NibblesSpanking\NibblesSpanking_1_1.hkx
+b -Tn NibblesSpanking_2_1 ..\NibblesSpawnedFurniture\NibblesSpanking\NibblesSpanking_2_1.hkx
+b -Tn NibblesSpanking_3_1 ..\NibblesSpawnedFurniture\NibblesSpanking\NibblesSpanking_3_1.hkx
+b -Tn NibblesSpanking_4_1 ..\NibblesSpawnedFurniture\NibblesSpanking\NibblesSpanking_4_1.hkx
+b -Tn NibblesSpanking_5_1 ..\NibblesSpawnedFurniture\NibblesSpanking\NibblesSpanking_5_1.hkx
+b -o NibblesSpanking_1_0 ..\NibblesSpawnedFurniture\NibblesSpanking\NibblesSpanking_1_0.hkx Chair01 Paddle01
+b -o NibblesSpanking_2_0 ..\NibblesSpawnedFurniture\NibblesSpanking\NibblesSpanking_2_0.hkx Chair01 Paddle01
+b -o NibblesSpanking_3_0 ..\NibblesSpawnedFurniture\NibblesSpanking\NibblesSpanking_3_0.hkx Chair01 Paddle01
+b -o NibblesSpanking_4_0 ..\NibblesSpawnedFurniture\NibblesSpanking\NibblesSpanking_4_0.hkx Chair01 Paddle01
+b -o NibblesSpanking_5_0 ..\NibblesSpawnedFurniture\NibblesSpanking\NibblesSpanking_5_0.hkx Chair01 Paddle01
+b -Tn NibblesTablefuck_1_1 ..\NibblesSpawnedFurniture\NibblesTablefuck\NibblesTablefuck_1_1.hkx
+b -Tn NibblesTablefuck_2_1 ..\NibblesSpawnedFurniture\NibblesTablefuck\NibblesTablefuck_2_1.hkx
+b -Tn NibblesTablefuck_3_1 ..\NibblesSpawnedFurniture\NibblesTablefuck\NibblesTablefuck_3_1.hkx
+b -Tn NibblesTablefuck_4_1 ..\NibblesSpawnedFurniture\NibblesTablefuck\NibblesTablefuck_4_1.hkx
+b -Tn NibblesTablefuck_5_1 ..\NibblesSpawnedFurniture\NibblesTablefuck\NibblesTablefuck_5_1.hkx
+b -o NibblesTablefuck_1_0 ..\NibblesSpawnedFurniture\NibblesTablefuck\NibblesTablefuck_1_0.hkx Table01
+b -o NibblesTablefuck_2_0 ..\NibblesSpawnedFurniture\NibblesTablefuck\NibblesTablefuck_2_0.hkx Table01
+b -o NibblesTablefuck_3_0 ..\NibblesSpawnedFurniture\NibblesTablefuck\NibblesTablefuck_3_0.hkx Table01
+b -o NibblesTablefuck_4_0 ..\NibblesSpawnedFurniture\NibblesTablefuck\NibblesTablefuck_4_0.hkx Table01
+b -o NibblesTablefuck_5_0 ..\NibblesSpawnedFurniture\NibblesTablefuck\NibblesTablefuck_5_0.hkx Table01
+b -o NibblesTablestandingbehind_1_1 ..\NibblesSpawnedFurniture\NibblesTablestandingbehind\NibblesTablestandingbehind_1_1.hkx Nibblesnobleendtable01
+b -o NibblesTablestandingbehind_2_1 ..\NibblesSpawnedFurniture\NibblesTablestandingbehind\NibblesTablestandingbehind_2_1.hkx Nibblesnobleendtable01
+b -o NibblesTablestandingbehind_3_1 ..\NibblesSpawnedFurniture\NibblesTablestandingbehind\NibblesTablestandingbehind_3_1.hkx Nibblesnobleendtable01
+b -o NibblesTablestandingbehind_4_1 ..\NibblesSpawnedFurniture\NibblesTablestandingbehind\NibblesTablestandingbehind_4_1.hkx Nibblesnobleendtable01
+b -o NibblesTablestandingbehind_5_1 ..\NibblesSpawnedFurniture\NibblesTablestandingbehind\NibblesTablestandingbehind_5_1.hkx Nibblesnobleendtable01
+b -Tn NibblesTablestandingbehind_1_0 ..\NibblesSpawnedFurniture\NibblesTablestandingbehind\NibblesTablestandingbehind_1_0.hkx
+b -Tn NibblesTablestandingbehind_2_0 ..\NibblesSpawnedFurniture\NibblesTablestandingbehind\NibblesTablestandingbehind_2_0.hkx
+b -Tn NibblesTablestandingbehind_3_0 ..\NibblesSpawnedFurniture\NibblesTablestandingbehind\NibblesTablestandingbehind_3_0.hkx
+b -Tn NibblesTablestandingbehind_4_0 ..\NibblesSpawnedFurniture\NibblesTablestandingbehind\NibblesTablestandingbehind_4_0.hkx
+b -Tn NibblesTablestandingbehind_5_0 ..\NibblesSpawnedFurniture\NibblesTablestandingbehind\NibblesTablestandingbehind_5_0.hkx
+b -o NibblesTablestandingfront_1_1 ..\NibblesSpawnedFurniture\NibblesTablestandingfront\NibblesTablestandingfront_1_1.hkx Nibblesnobleendtable02
+b -o NibblesTablestandingfront_2_1 ..\NibblesSpawnedFurniture\NibblesTablestandingfront\NibblesTablestandingfront_2_1.hkx Nibblesnobleendtable02
+b -o NibblesTablestandingfront_3_1 ..\NibblesSpawnedFurniture\NibblesTablestandingfront\NibblesTablestandingfront_3_1.hkx Nibblesnobleendtable02
+b -o NibblesTablestandingfront_4_1 ..\NibblesSpawnedFurniture\NibblesTablestandingfront\NibblesTablestandingfront_4_1.hkx Nibblesnobleendtable02
+b -o NibblesTablestandingfront_5_1 ..\NibblesSpawnedFurniture\NibblesTablestandingfront\NibblesTablestandingfront_5_1.hkx Nibblesnobleendtable02
+b -Tn NibblesTablestandingfront_1_0 ..\NibblesSpawnedFurniture\NibblesTablestandingfront\NibblesTablestandingfront_1_0.hkx
+b -Tn NibblesTablestandingfront_2_0 ..\NibblesSpawnedFurniture\NibblesTablestandingfront\NibblesTablestandingfront_2_0.hkx
+b -Tn NibblesTablestandingfront_3_0 ..\NibblesSpawnedFurniture\NibblesTablestandingfront\NibblesTablestandingfront_3_0.hkx
+b -Tn NibblesTablestandingfront_4_0 ..\NibblesSpawnedFurniture\NibblesTablestandingfront\NibblesTablestandingfront_4_0.hkx
+b -Tn NibblesTablestandingfront_5_0 ..\NibblesSpawnedFurniture\NibblesTablestandingfront\NibblesTablestandingfront_5_0.hkx
+b -o NibblesTentacledoggy_1_0 ..\NibblesSpawnedFurniture\NibblesTentacledoggy\NibblesTentacledoggy_1_0.hkx NibblesFloraMushroom01Small TentacleDoggy1
+b -o NibblesTentacledoggy_2_0 ..\NibblesSpawnedFurniture\NibblesTentacledoggy\NibblesTentacledoggy_2_0.hkx NibblesFloraMushroom01Small TentacleDoggy2
+b -o NibblesTentacledoggy_3_0 ..\NibblesSpawnedFurniture\NibblesTentacledoggy\NibblesTentacledoggy_3_0.hkx NibblesFloraMushroom01Small TentacleDoggy3
+b -o NibblesTentacledoggy_4_0 ..\NibblesSpawnedFurniture\NibblesTentacledoggy\NibblesTentacledoggy_4_0.hkx NibblesFloraMushroom01Small TentacleDoggy4
+b -o NibblesTentacledoggy_5_0 ..\NibblesSpawnedFurniture\NibblesTentacledoggy\NibblesTentacledoggy_5_0.hkx NibblesFloraMushroom01Small TentacleDoggy5
+b -o NibblesWorkbench_1_1 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_1_1.hkx Workbench1
+b -o NibblesWorkbench_2_1 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_2_1.hkx Workbench1
+b -o NibblesWorkbench_3_1 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_3_1.hkx Workbench1
+b -o NibblesWorkbench_4_1 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_4_1.hkx Workbench1
+b -o NibblesWorkbench_5_1 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_5_1.hkx Workbench1
+b -o NibblesWorkbench_6_1 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_6_1.hkx Workbench1
+b -Tn NibblesWorkbench_1_0 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_1_0.hkx
+b -Tn NibblesWorkbench_2_0 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_2_0.hkx
+b -Tn NibblesWorkbench_3_0 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_3_0.hkx
+b -Tn NibblesWorkbench_4_0 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_4_0.hkx
+b -Tn NibblesWorkbench_5_0 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_5_0.hkx
+b -Tn NibblesWorkbench_6_0 ..\NibblesSpawnedFurniture\NibblesWorkbench\NibblesWorkbench_6_0.hkx

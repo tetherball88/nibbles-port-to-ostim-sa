@@ -1,0 +1,77 @@
+{
+    "name": "Nibbles Standing Fuck",
+    "modpack": "Nibbles",
+    "length": 2,
+    "navigations": [
+        {
+            "destination": "NibblesStandingfuck-4",
+            "description": "Next(climax)",
+            "icon": "OStim/symbols/climax"
+        },
+        {
+            "destination": "NibblesStandingfuck-2",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_regular_standing_nibbles",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesStandingfuck_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "sosBend": 0,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ],
+            "autoTransitions": {
+                "climax": "NibblesStandingfuck-4"
+            }
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "suspended"
+            ],
+            "autoTransitions": {
+                "climax": "NibblesStandingfuck-4"
+            }
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingbody"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "hugging"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "gropingbutt"
+        }
+    ],
+    "tags": [
+        "carry"
+    ]
+}

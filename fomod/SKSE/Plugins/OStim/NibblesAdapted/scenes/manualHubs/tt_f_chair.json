@@ -1,0 +1,38 @@
+{
+    "name": "TT F Chair",
+    "modpack": "Nibbles",
+    "length": 2.0,
+    "furniture": "chair",
+    "speeds": [
+        {
+            "animation": "OStimBench1PSittingF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "OStimChair1PSittingF",
+            "description": "TT F Chair",
+            "icon": "OStim/tt_pack",
+            "priority": 0
+        },
+        {
+            "destination": "OStimChair1PSittingF",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false
+        }
+    ],
+    "noRandomSelection": true
+}

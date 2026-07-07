@@ -1,0 +1,65 @@
+{
+    "name": "Nibbles Spanking (Paddle)",
+    "modpack": "Nibbles",
+    "length": 5.2,
+    "navigations": [
+        {
+            "origin": "tt_fm_chair_male_dom_nibbles",
+            "description": "Nibbles Spanking (Paddle)",
+            "icon": "OStim/sexual/spank_left_mf"
+        },
+        {
+            "destination": "NibblesAfSpanking-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_chair_male_dom_nibbles",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesAfSpanking_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -3,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingfront"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingarm"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "spanking"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "nibbles",
+        "spank",
+        "dom"
+    ],
+    "furniture": "chair"
+}

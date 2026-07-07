@@ -1,0 +1,50 @@
+{
+    "name": "Nibbles Cowgirl 3",
+    "modpack": "Nibbles",
+    "length": 5,
+    "destination": "NibblesCowgirl3-3",
+    "speeds": [
+        {
+            "animation": "NibblesCowgirl3_4"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 1,
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "allfours",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1,
+            "performer": 1
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "mounting"
+        }
+    ],
+    "tags": [
+        "nibbles",
+        "cowgirl",
+        "transition"
+    ]
+}

@@ -1,0 +1,64 @@
+{
+    "name": "Nibbles Spanking (Chair)",
+    "modpack": "Nibbles",
+    "length": 4.266667,
+    "navigations": [
+        {
+            "destination": "NibblesSpankingchair-3",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "NibblesSpankingchair-1",
+            "description": "Back",
+            "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "tt_fm_sf_chair_male_dom_anubs",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesSpankingchair_2"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -5,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "lyingfront"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "holdingbody"
+        },
+        {
+            "actor": 0,
+            "target": 1,
+            "type": "spanking"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "nibbles",
+        "spank",
+        "dom"
+    ]
+}

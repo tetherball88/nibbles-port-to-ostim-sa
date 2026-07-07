@@ -1,0 +1,61 @@
+{
+    "name": "Nibbles Bondage Post Onahole",
+    "modpack": "Nibbles",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_sf_other_female_dom_nibbles",
+            "description": "Nibbles Bondage Post Onahole"
+        },
+        {
+            "destination": "NibblesBondageposttoyfemdom-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_fm_sf_other_female_dom_nibbles",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesBondageposttoyfemdom_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "kneeling"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "handjob"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "holdingthigh"
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "femdom",
+        "dom"
+    ]
+}

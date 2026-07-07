@@ -1,0 +1,50 @@
+{
+    "name": "Nibbles Reverse Lotus 2",
+    "modpack": "Nibbles",
+    "length": 5.2,
+    "destination": "NibblesReverselotus2-4",
+    "speeds": [
+        {
+            "animation": "NibblesReverselotus2_5"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "sitting",
+                "onbottom",
+                "climaxing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "kneeling",
+                "facingaway",
+                "ontop",
+                "climaxing"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "actor": 0,
+            "target": 1,
+            "performer": 1,
+            "type": "vaginalsex"
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "mounting"
+        }
+    ],
+    "tags": [
+        "reversecowgirl"
+    ]
+}

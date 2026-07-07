@@ -1,0 +1,45 @@
+{
+    "name": "Nibbles Smithy Fuck",
+    "modpack": "Nibbles",
+    "length": 14.8,
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesWorkbench_3"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": 0,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing",
+                "bendover",
+                "facingaway"
+            ]
+        }
+    ],
+    "noRandomSelection": true,
+    "tags": [
+        "nibbles",
+        "transition",
+        "doggystyle"
+    ],
+    "destination": "NibblesWorkbench-4"
+}

@@ -1,0 +1,44 @@
+{
+    "name": "Nibbles",
+    "modpack": "Nibbles",
+    "length": 2.0,
+    "speeds": [
+        {
+            "animation": "OStim2PStandingCloseFF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_ff_regular",
+            "description": "Nibbles",
+            "icon": "OStim/nibbles_pack",
+            "priority": 0
+        },
+        {
+            "destination": "tt_ff_regular",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        },
+        {
+            "intendedSex": "female",
+            "tags": [
+                "standing"
+            ],
+            "feetOnGround": true
+        }
+    ],
+    "noRandomSelection": true
+}

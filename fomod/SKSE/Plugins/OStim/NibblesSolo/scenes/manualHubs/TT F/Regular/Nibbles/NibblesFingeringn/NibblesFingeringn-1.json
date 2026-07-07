@@ -1,0 +1,48 @@
+{
+    "name": "Nibbles Fingering",
+    "modpack": "Nibbles",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_f_regular_nibbles",
+            "description": "Nibbles Fingering",
+            "icon": "OStim/sexual/femalemasturbation"
+        },
+        {
+            "destination": "NibblesFingeringn-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "tt_f_regular_nibbles",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesFingeringn_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "sitting",
+                "spreadlegs"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "rubbingclitoris",
+            "actor": 0,
+            "target": 0
+        }
+    ],
+    "tags": [
+        "nibbles"
+    ]
+}

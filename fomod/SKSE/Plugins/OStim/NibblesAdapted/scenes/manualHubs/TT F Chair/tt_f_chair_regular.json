@@ -1,0 +1,38 @@
+{
+    "name": "Regular",
+    "modpack": "Nibbles",
+    "length": 2.0,
+    "furniture": "chair",
+    "speeds": [
+        {
+            "animation": "OStimBench1PSittingF"
+        }
+    ],
+    "navigations": [
+        {
+            "origin": "tt_f_chair",
+            "description": "Regular",
+            "icon": "OStim/positional/assup_f",
+            "priority": 0
+        },
+        {
+            "destination": "tt_f_chair",
+            "description": "Return",
+            "icon": "OStim/symbols/return",
+            "priority": -1000
+        }
+    ],
+    "tags": [
+        "idle"
+    ],
+    "actors": [
+        {
+            "intendedSex": "female",
+            "tags": [
+                "sitting"
+            ],
+            "feetOnGround": false
+        }
+    ],
+    "noRandomSelection": true
+}
