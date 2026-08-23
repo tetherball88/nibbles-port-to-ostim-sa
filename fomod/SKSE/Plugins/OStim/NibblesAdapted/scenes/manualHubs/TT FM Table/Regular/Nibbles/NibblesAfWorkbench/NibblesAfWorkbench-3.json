@@ -2,13 +2,6 @@
     "name": "Nibbles Smithy Fuck",
     "modpack": "Nibbles",
     "length": 14.8,
-    "actions": [
-        {
-            "type": "vaginalsex",
-            "actor": 0,
-            "target": 1
-        }
-    ],
     "speeds": [
         {
             "animation": "NibblesAfWorkbench_3"
@@ -33,6 +26,13 @@
                 "bendover",
                 "facingaway"
             ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "vaginalsex",
+            "actor": 0,
+            "target": 1
         }
     ],
     "tags": [
