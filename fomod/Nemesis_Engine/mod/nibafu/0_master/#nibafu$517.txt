@@ -1,0 +1,4 @@
+		<hkobject name="#nibafu$517" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">Paddle01</hkparam>
+		</hkobject>
+

@@ -60,7 +60,7 @@
         "anvil"
     ],
     "furniture": "table",
-    "offset": {
+    "hkxOffset": {
         "y": 30
     }
 }

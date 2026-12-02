@@ -1,0 +1,55 @@
+		<hkobject name="#nibafu$496" class="hkbStateMachineEventPropertyArray" signature="0xb07b4388">
+			<hkparam name="events" numelements="10">
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#nibafu$491</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#nibafu$491</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#nibafu$492</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#nibafu$492</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#nibafu$493</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#nibafu$493</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#nibafu$494</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#nibafu$494</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#nibafu$495</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#nibafu$495</hkparam>
+				</hkobject>
+
+			</hkparam>
+		</hkobject>
+

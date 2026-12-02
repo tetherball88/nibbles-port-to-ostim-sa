@@ -58,7 +58,7 @@
         "nibbles"
     ],
     "furniture": "table",
-    "offset": {
+    "hkxOffset": {
         "y": 45,
         "z": 8,
         "r": 180

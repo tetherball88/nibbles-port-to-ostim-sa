@@ -11,7 +11,7 @@
         {
             "origin": "tt_fm_regular",
             "description": "Non Sexual",
-            "icon": "OStim/sensual/approach_fm",
+            "icon": "OIconForge/hubs/non_sexual",
             "priority": -5
         },
         {

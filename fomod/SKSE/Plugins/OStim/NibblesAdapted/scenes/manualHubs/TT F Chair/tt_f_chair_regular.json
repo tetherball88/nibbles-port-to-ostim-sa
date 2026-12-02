@@ -12,7 +12,7 @@
         {
             "origin": "tt_f_chair",
             "description": "Regular",
-            "icon": "OStim/positional/assup_f",
+            "icon": "OIconForge/hubs/regular",
             "priority": 0
         },
         {

@@ -61,7 +61,6 @@
             "type": "holdinghip"
         }
     ],
-    "noRandomSelection": true,
     "tags": [
         "dom"
     ],

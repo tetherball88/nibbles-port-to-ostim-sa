@@ -1,0 +1,27 @@
+		<hkobject name="#nibhum$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">NibblesHuman_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="222">
+				#nibhum$4 #nibhum$10 #nibhum$13 #nibhum$16 #nibhum$19 #nibhum$22 #nibhum$25 #nibhum$28 #nibhum$31 #nibhum$34 #nibhum$37 #nibhum$40 #nibhum$43 #nibhum$46 #nibhum$49 #nibhum$52 #nibhum$55 #nibhum$58 #nibhum$61 #nibhum$64 #nibhum$67 #nibhum$70 #nibhum$73 #nibhum$76 #nibhum$79 #nibhum$82 #nibhum$85 #nibhum$88 #nibhum$91 #nibhum$94 #nibhum$97 #nibhum$100 #nibhum$103 #nibhum$106 #nibhum$109 #nibhum$112 #nibhum$115 #nibhum$118 #nibhum$121 #nibhum$124 #nibhum$127 #nibhum$130 #nibhum$133 #nibhum$136 #nibhum$139 #nibhum$142 #nibhum$145 #nibhum$148 #nibhum$151 #nibhum$154 #nibhum$157 #nibhum$160 #nibhum$163 #nibhum$166 #nibhum$169 #nibhum$172 #nibhum$175 #nibhum$178 #nibhum$181 #nibhum$184 #nibhum$187 #nibhum$190 #nibhum$193 #nibhum$196 #nibhum$199 #nibhum$202 #nibhum$205 #nibhum$208 #nibhum$211 #nibhum$214 #nibhum$217 #nibhum$220 #nibhum$223 #nibhum$226 #nibhum$229 #nibhum$232 #nibhum$235 #nibhum$238 #nibhum$241 #nibhum$244 #nibhum$247 #nibhum$250 #nibhum$253 #nibhum$256 #nibhum$259 #nibhum$262 #nibhum$265 #nibhum$268 #nibhum$271 #nibhum$274 #nibhum$277 #nibhum$280 #nibhum$283 #nibhum$286 #nibhum$289 #nibhum$292 #nibhum$295 #nibhum$298 #nibhum$301 #nibhum$304 #nibhum$307 #nibhum$310 #nibhum$313 #nibhum$316 #nibhum$319 #nibhum$322 #nibhum$325 #nibhum$328 #nibhum$331 #nibhum$334 #nibhum$337 #nibhum$340 #nibhum$343 #nibhum$346 #nibhum$349 #nibhum$352 #nibhum$355 #nibhum$358 #nibhum$361 #nibhum$364 #nibhum$367 #nibhum$370 #nibhum$373 #nibhum$376 #nibhum$379 #nibhum$382 #nibhum$385 #nibhum$388 #nibhum$391 #nibhum$394 #nibhum$397 #nibhum$400 #nibhum$403 #nibhum$406 #nibhum$409 #nibhum$412 #nibhum$415 #nibhum$418 #nibhum$421 #nibhum$424 #nibhum$427 #nibhum$430 #nibhum$433 #nibhum$436 #nibhum$439 #nibhum$442 #nibhum$445 #nibhum$448 #nibhum$451 #nibhum$454 #nibhum$457 #nibhum$460 #nibhum$463 #nibhum$466 #nibhum$469 #nibhum$472 #nibhum$475 #nibhum$478 #nibhum$481 #nibhum$484 #nibhum$487 #nibhum$490 #nibhum$493 #nibhum$496 #nibhum$499 #nibhum$502 #nibhum$505 #nibhum$508 #nibhum$511 #nibhum$514 #nibhum$517 #nibhum$520 #nibhum$523 #nibhum$526 #nibhum$529 #nibhum$532 #nibhum$535 #nibhum$538 #nibhum$541 #nibhum$544 #nibhum$547 #nibhum$550 #nibhum$553 #nibhum$556 #nibhum$559 #nibhum$562 #nibhum$565 #nibhum$568 #nibhum$571 #nibhum$574 #nibhum$577 #nibhum$580 #nibhum$583 #nibhum$586 #nibhum$589 #nibhum$592 #nibhum$595 #nibhum$598 #nibhum$601 #nibhum$604 #nibhum$607 #nibhum$610 #nibhum$613 #nibhum$616 #nibhum$619 #nibhum$622 #nibhum$625 #nibhum$628 #nibhum$631 #nibhum$634 #nibhum$637 #nibhum$640 #nibhum$643 #nibhum$646 #nibhum$649 #nibhum$652 #nibhum$655 #nibhum$658 #nibhum$661 #nibhum$664 #nibhum$667 #nibhum$670
+			</hkparam>
+			<hkparam name="wildcardTransitions">#nibhum$673</hkparam>
+		</hkobject>
+

@@ -1,0 +1,27 @@
+		<hkobject name="#nibsfu$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">NibblesSpawnedFurniture_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="137">
+				#nibsfu$4 #nibsfu$10 #nibsfu$13 #nibsfu$16 #nibsfu$19 #nibsfu$22 #nibsfu$25 #nibsfu$28 #nibsfu$31 #nibsfu$34 #nibsfu$37 #nibsfu$40 #nibsfu$43 #nibsfu$46 #nibsfu$49 #nibsfu$52 #nibsfu$55 #nibsfu$58 #nibsfu$61 #nibsfu$64 #nibsfu$67 #nibsfu$70 #nibsfu$73 #nibsfu$76 #nibsfu$79 #nibsfu$82 #nibsfu$85 #nibsfu$88 #nibsfu$91 #nibsfu$94 #nibsfu$97 #nibsfu$100 #nibsfu$103 #nibsfu$106 #nibsfu$109 #nibsfu$112 #nibsfu$115 #nibsfu$118 #nibsfu$121 #nibsfu$124 #nibsfu$127 #nibsfu$130 #nibsfu$133 #nibsfu$136 #nibsfu$139 #nibsfu$142 #nibsfu$145 #nibsfu$148 #nibsfu$151 #nibsfu$154 #nibsfu$157 #nibsfu$160 #nibsfu$163 #nibsfu$166 #nibsfu$169 #nibsfu$172 #nibsfu$175 #nibsfu$181 #nibsfu$187 #nibsfu$193 #nibsfu$199 #nibsfu$205 #nibsfu$211 #nibsfu$217 #nibsfu$223 #nibsfu$229 #nibsfu$235 #nibsfu$241 #nibsfu$247 #nibsfu$253 #nibsfu$259 #nibsfu$265 #nibsfu$271 #nibsfu$277 #nibsfu$283 #nibsfu$289 #nibsfu$295 #nibsfu$301 #nibsfu$307 #nibsfu$313 #nibsfu$319 #nibsfu$325 #nibsfu$332 #nibsfu$339 #nibsfu$346 #nibsfu$353 #nibsfu$360 #nibsfu$366 #nibsfu$372 #nibsfu$378 #nibsfu$384 #nibsfu$390 #nibsfu$396 #nibsfu$404 #nibsfu$412 #nibsfu$421 #nibsfu$431 #nibsfu$441 #nibsfu$447 #nibsfu$453 #nibsfu$459 #nibsfu$465 #nibsfu$471 #nibsfu$478 #nibsfu$485 #nibsfu$492 #nibsfu$499 #nibsfu$506 #nibsfu$512 #nibsfu$518 #nibsfu$524 #nibsfu$530 #nibsfu$536 #nibsfu$542 #nibsfu$548 #nibsfu$554 #nibsfu$560 #nibsfu$566 #nibsfu$572 #nibsfu$578 #nibsfu$584 #nibsfu$590 #nibsfu$596 #nibsfu$602 #nibsfu$608 #nibsfu$614 #nibsfu$620 #nibsfu$627 #nibsfu$634 #nibsfu$641 #nibsfu$648 #nibsfu$655 #nibsfu$661 #nibsfu$667 #nibsfu$673 #nibsfu$679 #nibsfu$685
+			</hkparam>
+			<hkparam name="wildcardTransitions">#nibsfu$691</hkparam>
+		</hkobject>
+

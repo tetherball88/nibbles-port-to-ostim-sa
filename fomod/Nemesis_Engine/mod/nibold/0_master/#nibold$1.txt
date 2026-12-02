@@ -1,0 +1,27 @@
+		<hkobject name="#nibold$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">NibblesOld_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="177">
+				#nibold$4 #nibold$10 #nibold$13 #nibold$16 #nibold$19 #nibold$22 #nibold$25 #nibold$28 #nibold$31 #nibold$34 #nibold$37 #nibold$40 #nibold$43 #nibold$46 #nibold$49 #nibold$52 #nibold$55 #nibold$58 #nibold$61 #nibold$64 #nibold$67 #nibold$70 #nibold$73 #nibold$76 #nibold$79 #nibold$82 #nibold$85 #nibold$88 #nibold$91 #nibold$94 #nibold$97 #nibold$100 #nibold$103 #nibold$106 #nibold$109 #nibold$112 #nibold$115 #nibold$118 #nibold$121 #nibold$124 #nibold$127 #nibold$130 #nibold$133 #nibold$136 #nibold$139 #nibold$142 #nibold$145 #nibold$148 #nibold$151 #nibold$154 #nibold$157 #nibold$160 #nibold$163 #nibold$166 #nibold$169 #nibold$172 #nibold$175 #nibold$178 #nibold$181 #nibold$184 #nibold$187 #nibold$190 #nibold$193 #nibold$196 #nibold$199 #nibold$202 #nibold$205 #nibold$208 #nibold$211 #nibold$214 #nibold$217 #nibold$220 #nibold$223 #nibold$226 #nibold$229 #nibold$232 #nibold$235 #nibold$238 #nibold$241 #nibold$244 #nibold$247 #nibold$250 #nibold$253 #nibold$256 #nibold$259 #nibold$262 #nibold$265 #nibold$268 #nibold$271 #nibold$274 #nibold$277 #nibold$280 #nibold$283 #nibold$286 #nibold$289 #nibold$292 #nibold$295 #nibold$298 #nibold$301 #nibold$304 #nibold$307 #nibold$310 #nibold$313 #nibold$316 #nibold$319 #nibold$322 #nibold$325 #nibold$328 #nibold$331 #nibold$334 #nibold$337 #nibold$340 #nibold$343 #nibold$346 #nibold$349 #nibold$352 #nibold$355 #nibold$358 #nibold$361 #nibold$364 #nibold$367 #nibold$370 #nibold$373 #nibold$376 #nibold$379 #nibold$382 #nibold$385 #nibold$388 #nibold$391 #nibold$394 #nibold$397 #nibold$400 #nibold$403 #nibold$406 #nibold$409 #nibold$412 #nibold$415 #nibold$418 #nibold$421 #nibold$424 #nibold$427 #nibold$430 #nibold$433 #nibold$436 #nibold$439 #nibold$442 #nibold$445 #nibold$448 #nibold$451 #nibold$454 #nibold$457 #nibold$460 #nibold$463 #nibold$466 #nibold$469 #nibold$472 #nibold$475 #nibold$478 #nibold$481 #nibold$484 #nibold$487 #nibold$490 #nibold$493 #nibold$496 #nibold$499 #nibold$502 #nibold$505 #nibold$508 #nibold$511 #nibold$514 #nibold$517 #nibold$520 #nibold$523 #nibold$526 #nibold$529 #nibold$532 #nibold$535
+			</hkparam>
+			<hkparam name="wildcardTransitions">#nibold$538</hkparam>
+		</hkobject>
+

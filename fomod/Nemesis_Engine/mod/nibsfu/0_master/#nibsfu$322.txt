@@ -1,0 +1,4 @@
+		<hkobject name="#nibsfu$322" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">Onahole01</hkparam>
+		</hkobject>
+

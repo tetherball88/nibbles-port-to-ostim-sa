@@ -42,7 +42,7 @@
     ],
     "furniture": "table",
     "destination": "NibblesAfWorkbench-4",
-    "offset": {
+    "hkxOffset": {
         "y": 30,
         "r": -90
     }

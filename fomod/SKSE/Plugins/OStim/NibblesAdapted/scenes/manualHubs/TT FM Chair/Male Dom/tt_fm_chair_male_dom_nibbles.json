@@ -12,7 +12,7 @@
         {
             "origin": "tt_fm_chair_male_dom",
             "description": "Nibbles",
-            "icon": "OStim/nibbles_pack",
+            "icon": "OIconForge/hubs/nibbles",
             "priority": 0
         },
         {

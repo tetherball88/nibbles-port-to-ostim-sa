@@ -1,0 +1,8 @@
+		<hkobject name="#nibles$2" class="hkbEvaluateExpressionModifier" signature="0xf900f6be">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">2</hkparam>
+			<hkparam name="name">NibblesLesbian_DefaultModifier</hkparam>
+			<hkparam name="enable">true</hkparam>
+			<hkparam name="expressions">#nibles$3</hkparam>
+		</hkobject>
+

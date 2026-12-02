@@ -12,19 +12,19 @@
         {
             "origin": "OStimTable2PBehindFF",
             "description": "TT FF Table",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {
             "origin": "OStimTable2PStandingLeaningFF",
             "description": "TT FF Table",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {
             "origin": "OStimTable2PStandingSittingFF",
             "description": "TT FF Table",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {

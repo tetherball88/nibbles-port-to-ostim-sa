@@ -12,13 +12,13 @@
         {
             "origin": "OStimShelf2PBehindMF",
             "description": "TT FM Shelf",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {
             "origin": "OStimShelf2PBendOverMF",
             "description": "TT FM Shelf",
-            "icon": "OStim/tt_pack",
+            "icon": "OIconForge/hubs/tt_pack",
             "priority": 0
         },
         {

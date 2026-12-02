@@ -59,7 +59,7 @@
     ],
     "tags": [],
     "furniture": "shelf",
-    "offset": {
+    "hkxOffset": {
         "y": -40
     }
 }

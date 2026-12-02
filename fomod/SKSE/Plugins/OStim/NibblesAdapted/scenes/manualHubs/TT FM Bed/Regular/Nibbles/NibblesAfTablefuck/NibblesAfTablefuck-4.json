@@ -77,7 +77,7 @@
         "missionary"
     ],
     "furniture": "bed",
-    "offset": {
+    "hkxOffset": {
         "z": -44
     }
 }

@@ -12,7 +12,7 @@
         {
             "origin": "tt_f_chair_regular",
             "description": "Nibbles",
-            "icon": "OStim/nibbles_pack",
+            "icon": "OIconForge/hubs/nibbles",
             "priority": 0
         },
         {

@@ -1,0 +1,13 @@
+		<hkobject name="#nibsfu$241" class="hkbStateMachineStateInfo" signature="0xed7f9d0">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="listeners" numelements="0"></hkparam>
+			<hkparam name="enterNotifyEvents">#nibsfu$245</hkparam>
+			<hkparam name="exitNotifyEvents">#nibsfu$246</hkparam>
+			<hkparam name="transitions">null</hkparam>
+			<hkparam name="generator">#nibsfu$242</hkparam>
+			<hkparam name="name">NibblesSpawnedFurniture_Anim67</hkparam>
+			<hkparam name="stateId">67</hkparam>
+			<hkparam name="probability">1.000000</hkparam>
+			<hkparam name="enable">true</hkparam>
+		</hkobject>
+

@@ -49,7 +49,7 @@
         "doggystyle"
     ],
     "furniture": "table",
-    "offset": {
+    "hkxOffset": {
         "y": 30
     }
 }

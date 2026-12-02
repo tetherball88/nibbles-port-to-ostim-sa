@@ -1,0 +1,8 @@
+		<hkobject name="#nibafu$5" class="hkbModifierGenerator" signature="0x1f81fae6">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">1</hkparam>
+			<hkparam name="name">NibblesAdapted_Modifier8</hkparam>
+			<hkparam name="modifier">#nibafu$8</hkparam>
+			<hkparam name="generator">#nibafu$1</hkparam>
+		</hkobject>
+

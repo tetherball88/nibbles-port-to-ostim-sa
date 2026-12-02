@@ -1,0 +1,4 @@
+		<hkobject name="#nibafu$502" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">ChestLower5</hkparam>
+		</hkobject>
+

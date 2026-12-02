@@ -1,0 +1,4 @@
+		<hkobject name="#nibsfu$418" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">Tentacle32</hkparam>
+		</hkobject>
+

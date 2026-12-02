@@ -1,0 +1,15 @@
+		<hkobject name="#nibsfu$185" class="hkbStateMachineEventPropertyArray" signature="0xb07b4388">
+			<hkparam name="events" numelements="2">
+				<hkobject>
+					<hkparam name="id">937</hkparam>
+					<hkparam name="payload">#nibsfu$184</hkparam>
+				</hkobject>
+
+				<hkobject>
+					<hkparam name="id">936</hkparam>
+					<hkparam name="payload">#nibsfu$184</hkparam>
+				</hkobject>
+
+			</hkparam>
+		</hkobject>
+

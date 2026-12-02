@@ -12,7 +12,7 @@
         {
             "origin": "tt_ff_table_regular",
             "description": "Nibbles",
-            "icon": "OStim/nibbles_pack",
+            "icon": "OIconForge/hubs/nibbles",
             "priority": 0
         },
         {

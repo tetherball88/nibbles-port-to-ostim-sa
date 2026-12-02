@@ -1,0 +1,4 @@
+		<hkobject name="#nibafu$542" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">TentacleDoggy1</hkparam>
+		</hkobject>
+

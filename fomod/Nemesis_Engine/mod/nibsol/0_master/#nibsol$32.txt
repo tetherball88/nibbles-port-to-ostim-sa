@@ -1,0 +1,4 @@
+		<hkobject name="#nibsol$32" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">StaticBottles</hkparam>
+		</hkobject>
+

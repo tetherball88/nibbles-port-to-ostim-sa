@@ -1,0 +1,4 @@
+		<hkobject name="#nibsfu$575" class="hkbStringEventPayload" signature="0xed04256a">
+			<hkparam name="data">Nibblesnobleendtable01</hkparam>
+		</hkobject>
+

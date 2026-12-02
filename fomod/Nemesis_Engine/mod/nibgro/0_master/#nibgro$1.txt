@@ -1,0 +1,27 @@
+		<hkobject name="#nibgro$1" class="hkbStateMachine" signature="0x816c1dcb">
+			<hkparam name="variableBindingSet">null</hkparam>
+			<hkparam name="userData">0</hkparam>
+			<hkparam name="name">NibblesGroup_Root</hkparam>
+			<hkparam name="eventToSendWhenStateOrTransitionChanges">
+				<hkobject>
+					<hkparam name="id">-1</hkparam>
+					<hkparam name="payload">null</hkparam>
+				</hkobject>
+			</hkparam>
+			<hkparam name="startStateChooser">null</hkparam>
+			<hkparam name="startStateId">0</hkparam>
+			<hkparam name="returnToPreviousStateEventId">-1</hkparam>
+			<hkparam name="randomTransitionEventId">-1</hkparam>
+			<hkparam name="transitionToNextHigherStateEventId">-1</hkparam>
+			<hkparam name="transitionToNextLowerStateEventId">-1</hkparam>
+			<hkparam name="syncVariableIndex">-1</hkparam>
+			<hkparam name="wrapAroundStateId">false</hkparam>
+			<hkparam name="maxSimultaneousTransitions">32</hkparam>
+			<hkparam name="startStateMode">START_STATE_MODE_DEFAULT</hkparam>
+			<hkparam name="selfTransitionMode">SELF_TRANSITION_MODE_NO_TRANSITION</hkparam>
+			<hkparam name="states" numelements="30">
+				#nibgro$4 #nibgro$10 #nibgro$13 #nibgro$16 #nibgro$19 #nibgro$22 #nibgro$25 #nibgro$28 #nibgro$31 #nibgro$34 #nibgro$37 #nibgro$40 #nibgro$43 #nibgro$46 #nibgro$49 #nibgro$52 #nibgro$55 #nibgro$58 #nibgro$61 #nibgro$64 #nibgro$67 #nibgro$70 #nibgro$73 #nibgro$76 #nibgro$79 #nibgro$82 #nibgro$85 #nibgro$88 #nibgro$91 #nibgro$94
+			</hkparam>
+			<hkparam name="wildcardTransitions">#nibgro$97</hkparam>
+		</hkobject>
+
