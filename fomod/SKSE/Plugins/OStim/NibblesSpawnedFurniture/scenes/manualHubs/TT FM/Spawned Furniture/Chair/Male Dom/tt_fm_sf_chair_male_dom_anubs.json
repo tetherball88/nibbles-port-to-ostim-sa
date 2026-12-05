@@ -1,5 +1,5 @@
 {
-    "name": "Anubs",
+    "name": "Nibbles",
     "modpack": "Nibbles",
     "length": 2.0,
     "speeds": [
@@ -10,7 +10,7 @@
     "navigations": [
         {
             "origin": "tt_fm_sf_chair_male_dom",
-            "description": "Anubs",
+            "description": "Nibbles",
             "icon": "OIconForge/hubs/nibbles",
             "priority": 0
         },

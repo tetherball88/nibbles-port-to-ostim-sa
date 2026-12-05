@@ -1,0 +1,86 @@
+{
+    "name": "Nibbles Table Fuck",
+    "modpack": "Nibbles",
+    "length": 2,
+    "navigations": [
+        {
+            "origin": "tt_fm_bed_regular_nibbles",
+            "description": "Nibbles Table Fuck",
+            "icon": "OStim/sexual/table/missionary_mf"
+        },
+        {
+            "destination": "NibblesAfTablefuckSingleLeft-2",
+            "description": "Next",
+            "icon": "OStim/symbols/next"
+        },
+        {
+            "destination": "NibblesAfTablefuckSingleRight-1",
+            "description": "Switch Bed Side",
+            "icon": "OStim/symbols/switch"
+        },
+        {
+            "destination": "tt_fm_bed_regular_nibbles",
+            "description": "Return",
+            "icon": "OStim/symbols/return"
+        }
+    ],
+    "speeds": [
+        {
+            "animation": "NibblesAfTablefuck_1"
+        }
+    ],
+    "actors": [
+        {
+            "intendedSex": "male",
+            "sosBend": -6,
+            "scale": 1,
+            "feetOnGround": true,
+            "tags": [
+                "standing"
+            ]
+        },
+        {
+            "intendedSex": "female",
+            "scale": 1,
+            "feetOnGround": false,
+            "tags": [
+                "lyingback"
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "kissing",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "holdinghand",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "type": "holdinghead",
+            "actor": 0,
+            "target": 1
+        },
+        {
+            "actor": 1,
+            "target": 0,
+            "type": "leglocking"
+        }
+    ],
+    "tags": [
+        "nibbles",
+        "romantic"
+    ],
+    "furniture": "singlebed",
+    "offset": {
+        "x": 22
+    },
+    "scaleOffsetWithFurniture": true,
+    "hkxOffset": {
+        "z": -44,
+        "x": -48
+    }
+}

@@ -4,14 +4,19 @@
     "length": 2,
     "navigations": [
         {
-            "destination": "NibblesAfTablefuck-5",
+            "destination": "NibblesAfTablefuckSingleLeft-5",
             "description": "Next(climax)",
             "icon": "OStim/symbols/climax"
         },
         {
-            "destination": "NibblesAfTablefuck-3",
+            "destination": "NibblesAfTablefuckSingleLeft-3",
             "description": "Back",
             "icon": "OStim/symbols/previous"
+        },
+        {
+            "destination": "NibblesAfTablefuckSingleRight-4",
+            "description": "Switch Bed Side",
+            "icon": "OStim/symbols/switch"
         },
         {
             "destination": "tt_fm_bed_regular_nibbles",
@@ -34,7 +39,7 @@
                 "standing"
             ],
             "autoTransitions": {
-                "climax": "NibblesAfTablefuck-5"
+                "climax": "NibblesAfTablefuckSingleLeft-5"
             }
         },
         {
@@ -45,7 +50,7 @@
                 "lyingback"
             ],
             "autoTransitions": {
-                "climax": "NibblesAfTablefuck-5"
+                "climax": "NibblesAfTablefuckSingleLeft-5"
             }
         }
     ],
@@ -76,8 +81,13 @@
         "romantic",
         "missionary"
     ],
-    "furniture": "bed",
+    "furniture": "singlebed",
+    "offset": {
+        "x": 22
+    },
+    "scaleOffsetWithFurniture": true,
     "hkxOffset": {
-        "z": -44
+        "z": -44,
+        "x": -48
     }
 }
